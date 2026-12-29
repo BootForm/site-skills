@@ -104,6 +104,7 @@ plugins/
       theme/                        ← colours, fonts, radius, logo, favicon
         SKILL.md
         scripts/palette.mjs         ← one brand colour in, every colour token and a contrast report out
+        scripts/palette.test.mjs    ← contrast checks for palette.mjs (node --test)
       icons/SKILL.md                ← Lucide icons and header social links
   bootform/
     .claude-plugin/plugin.json
